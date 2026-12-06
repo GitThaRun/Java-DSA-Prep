@@ -50,7 +50,7 @@ public class BasebsllGame {
             }
 
             else{
-                st.push(Integer.parseInt(s));
+                st.push(Integer.valueOf(s));
             }
         }
 
